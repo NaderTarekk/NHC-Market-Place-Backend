@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:/Users/EL11_gazy/source/repos/MarketPlace.API -type f -name *.ts)",
+      "Bash(find c:/Users/EL11_gazy/source/repos -name package.json -not -path */node_modules/*)",
+      "Bash(xargs grep:*)",
+      "Bash(find c:/Users/EL11_gazy/Desktop -name *.ts)",
+      "Bash(find c:/Users/EL11_gazy -maxdepth 3 -type d -name *market* -o -type d -name *Market* -o -type d -name *noqta* -o -type d -name *Noqta*)",
+      "Bash(xargs -I{} dirname {})",
+      "Bash(xargs -I{} ls {})",
+      "Bash(find c:/Users/EL11_gazy -name environment.ts -not -path */node_modules/*)",
+      "Bash(find c:/Users/EL11_gazy -name *.service.ts -not -path */node_modules/*)"
+    ]
+  }
+}

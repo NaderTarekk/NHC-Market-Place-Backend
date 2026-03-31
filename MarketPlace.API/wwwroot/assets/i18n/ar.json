@@ -1,0 +1,23 @@
+{
+    "home": "الرئيسية",
+    "products": "المنتجات",
+    "profile": "الصفحة الشخصية",
+    "name": "الاسم",
+    "email": "الايميل",
+    "Mobile": "الموبايل",
+    "subscribe": "اشترك الان",
+    "cart": "السلة",
+    "search": "ابحث",
+    "fav": "المفضلة",
+    "categories": "الفئات",
+    "chat": "الدردشة",
+    "manageCategories": "إدارة الفئات",
+    "brands": "العلامات التجارية",
+    "reviews": "التقييمات",
+    "dashboard": "لوحة تحكم",
+    "adminPage": "صفحة الأدمن",
+    "manageProducts": "إدارة المنتجات",
+    "logout": "تسجيل الخروج",
+    "login": "تسجيل الدخول",
+    "register": "تسجيل حساب"
+}

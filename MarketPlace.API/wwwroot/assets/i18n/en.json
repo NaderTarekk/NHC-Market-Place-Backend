@@ -1,0 +1,22 @@
+{
+    "home": "Home",
+    "products": "Products",
+    "profile": "Profile",
+    "name": "Names",
+    "email": "Email",
+    "Mobile": "Mobile",
+    "subscribe": "Subscribe Now",
+    "cart": "Cart",
+    "fav": "Favorites",
+    "categories": "Categories",
+    "reviews": "Reviews",
+    "brands": "Brands",
+    "chat": "Chat",
+    "manageCategories": "Manage Categories",
+    "adminPage": "Admin Page",
+    "dashboard": "Dashboard",
+    "manageProducts": "Manage Products",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+}
